@@ -56,7 +56,7 @@ python -I scripts/bijwerken.py --valideer         # de opbouw controleren, zonde
 ```
 
 We lezen wekelijks. Alleen de standaardbibliotheek van Python 3, hoogstens één verzoek per seconde, een eigen
-User-Agent en `robots.txt` als regel. Noemt een site daarin een AI-agent bij naam, dan lezen we hem niet. Tests:
+User-Agent en `robots.txt` als regel. Een site die geautomatiseerd lezen verbiedt, lezen we niet. Tests:
 `python -m unittest discover -s tests`.
 
 ## Licentie
