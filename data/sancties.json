@@ -1,5 +1,73 @@
 [
   {
+    "id": "novatech-solutions",
+    "datum": "2026-12-22",
+    "partij": "Novatech Solutions",
+    "soort": "boete",
+    "soorten": [
+      "boete"
+    ],
+    "bedrag_eur": 24846000,
+    "bedragen_eur": [
+      24846000
+    ],
+    "verlaagd": false,
+    "merk_of_site": "",
+    "reden": [
+      "aanbod_zonder_vergunning"
+    ],
+    "reden_nl": "kansspelen aangeboden zonder vergunning",
+    "stand": "onherroepelijk",
+    "stand_nl": "onherroepelijk",
+    "uitkomst": "",
+    "uitkomst_nl": "",
+    "uitspraken": [],
+    "documenten": [
+      {
+        "soort": "beslissing op bezwaar",
+        "datum": "2026-12-08",
+        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-12/2026-12-08_23613%20beslissing%20op%20bezwaar_Novatech.pdf"
+      },
+      {
+        "soort": "advies bezwaarschriftencommissie",
+        "datum": "",
+        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-12/23613_BAC%20advies%20Novatech.pdf"
+      },
+      {
+        "soort": "ander document",
+        "datum": "",
+        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-12/23613_Bijlage%20I%20-%20verslag%20van%20ambtshandeling.pdf"
+      },
+      {
+        "soort": "openbaarmakingsbesluit",
+        "datum": "2026-12-08",
+        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-12/2026-12-08_23613%20openbaarmakingsbesluit%20BOB_Novatech.pdf"
+      },
+      {
+        "soort": "boetebesluit",
+        "datum": "2025-12-16",
+        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-12/2025-12-16_21651_Novatech%20boetebesluit_sanctiebesluit.pdf"
+      },
+      {
+        "soort": "openbaarmakingsbesluit",
+        "datum": "2025-12-16",
+        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-03/2025-12-16_21651_openbaarmakingsbesluit%20Novatech_sanctiebesluit.pdf"
+      },
+      {
+        "soort": "besluit tot sanctie",
+        "datum": "2024-10-30",
+        "url": "https://kansspelautoriteit.nl/sites/default/files/01-325-106_besluit_lod_novatech_solutions_nv.pdf"
+      },
+      {
+        "soort": "openbaarmakingsbesluit",
+        "datum": "2024-10-30",
+        "url": "https://kansspelautoriteit.nl/sites/default/files/01-325-127-besluit_openbaarmaking_lod_novatech_solutions_nv.pdf"
+      }
+    ],
+    "bron_url": "https://kansspelautoriteit.nl/novatech-solutions",
+    "gelezen_op": "2026-12-23"
+  },
+  {
     "id": "influencer-promoot-illegale-kansspelen",
     "datum": "2026-11-20",
     "partij": "Influencer promoot illegale kansspelen",
@@ -88,7 +156,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/tulipa-ent-limited-1",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "3-102-897762-ltda-0",
@@ -175,7 +243,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/endorphina-limited-en-endorphina-ltd",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "jaco-v-i-p-limitada",
@@ -211,7 +279,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/jaco-v-i-p-limitada",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "eod-code-srl",
@@ -305,7 +373,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/virtual-connect-s-r-l-0",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "skygrow-group-limitada",
@@ -395,7 +463,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/hillside",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "sun-block-media-labs-2-0-ltd",
@@ -459,70 +527,6 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/sun-block-media-labs-2-0-ltd",
-    "gelezen_op": "2026-12-15"
-  },
-  {
-    "id": "sbm-holding-group",
-    "datum": "2026-08-14",
-    "partij": "SBM Holding Group",
-    "soort": "invordering",
-    "soorten": [
-      "invordering",
-      "last_onder_dwangsom"
-    ],
-    "bedrag_eur": 225000,
-    "bedragen_eur": [
-      225000
-    ],
-    "verlaagd": false,
-    "merk_of_site": "",
-    "reden": [
-      "dwangsom_verbeurd"
-    ],
-    "reden_nl": "opgelegde last niet nageleefd, dwangsommen verbeurd",
-    "stand": "onherroepelijk",
-    "stand_nl": "onherroepelijk",
-    "uitkomst": "",
-    "uitkomst_nl": "",
-    "uitspraken": [],
-    "documenten": [
-      {
-        "soort": "invorderingsbesluit",
-        "datum": "2026-07-17",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-08/2026-07-17_19261_%20Invorderingsbesluit%20SBM%20Holding%20Group.pdf"
-      },
-      {
-        "soort": "openbaarmakingsbesluit",
-        "datum": "2026-07-17",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-08/2026-07-17_19261_Besluit%20openbaarmaking%20SBM%20Holding.pdf"
-      },
-      {
-        "soort": "beslissing op bezwaar",
-        "datum": "2026-05-12",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-06/2026-12-05%2020165%20BOB%20SBM%20Holding%20Group%20Ltd%20Sanctiebesluit.pdf"
-      },
-      {
-        "soort": "beslissing op bezwaar",
-        "datum": "",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-06/2026-05-12%2020165%20bob%20kennisgeving%20SBM%20Holding%20Group%20Ltd.%20sanctiebesluit.pdf"
-      },
-      {
-        "soort": "openbaarmakingsbesluit",
-        "datum": "2026-05-12",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-06/2026-05-12%2020165%20%20openbaarmakingsbesluit%20SBM%20Holding%20Group%20Ltd%20sanctiebesluit.pdf"
-      },
-      {
-        "soort": "besluit tot sanctie",
-        "datum": "2025-07-14",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/sbm_holding_group_ltd-19261_lod_20250627.pdf"
-      },
-      {
-        "soort": "openbaarmakingsbesluit",
-        "datum": "2025-07-14",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/sbm_holding_group_ltd-19261_besluit_openbaarmaking_20250627.pdf"
-      }
-    ],
-    "bron_url": "https://kansspelautoriteit.nl/sbm-holding-group",
     "gelezen_op": "2026-12-15"
   },
   {
@@ -706,7 +710,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/kevenga-limitada",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "adventure-one-qss-inc-polymarket",
@@ -763,7 +767,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/adventure-one-qss-inc-polymarket",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "leovegas-gaming",
@@ -816,7 +820,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/leovegas-gaming",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "chestoption-sociedad-de-responsibilidad-limitada-0",
@@ -904,7 +908,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/711-b-v-0",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "sociedad-de-responsabilidad-limitada",
@@ -953,7 +957,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/sociedad-de-responsabilidad-limitada",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "leftlanepapi",
@@ -1019,7 +1023,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/leftlanepapi",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "optdeck-service-limited-4",
@@ -1055,7 +1059,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/optdeck-service-limited-4",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "nedergaming",
@@ -1093,54 +1097,6 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/nedergaming",
-    "gelezen_op": "2026-12-15"
-  },
-  {
-    "id": "novatech-solutions",
-    "datum": "2026-03-10",
-    "partij": "Novatech Solutions",
-    "soort": "boete",
-    "soorten": [
-      "boete"
-    ],
-    "bedrag_eur": 24846000,
-    "bedragen_eur": [
-      24846000
-    ],
-    "verlaagd": false,
-    "merk_of_site": "",
-    "reden": [
-      "aanbod_zonder_vergunning"
-    ],
-    "reden_nl": "kansspelen aangeboden zonder vergunning",
-    "stand": "onherroepelijk",
-    "stand_nl": "onherroepelijk",
-    "uitkomst": "",
-    "uitkomst_nl": "",
-    "uitspraken": [],
-    "documenten": [
-      {
-        "soort": "boetebesluit",
-        "datum": "2025-12-16",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-03/2025-12-16_21651_Novatech%20boetebesluit_sanctiebesluit.pdf"
-      },
-      {
-        "soort": "openbaarmakingsbesluit",
-        "datum": "2025-12-16",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/2026-03/2025-12-16_21651_openbaarmakingsbesluit%20Novatech_sanctiebesluit.pdf"
-      },
-      {
-        "soort": "besluit tot sanctie",
-        "datum": "2024-10-30",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/01-325-106_besluit_lod_novatech_solutions_nv.pdf"
-      },
-      {
-        "soort": "openbaarmakingsbesluit",
-        "datum": "2024-10-30",
-        "url": "https://kansspelautoriteit.nl/sites/default/files/01-325-127-besluit_openbaarmaking_lod_novatech_solutions_nv.pdf"
-      }
-    ],
-    "bron_url": "https://kansspelautoriteit.nl/novatech-solutions",
     "gelezen_op": "2026-12-15"
   },
   {
@@ -1225,7 +1181,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/buscarar-srl",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "magico-games-n-v",
@@ -1359,7 +1315,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/bingo-nederland-ltd",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "rouand-yt-2",
@@ -1519,7 +1475,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/toto-online-b-v-0",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "joi-gaming-limited-0",
@@ -1581,7 +1537,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/joi-gaming-limited-0",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "gammix-limited",
@@ -1676,7 +1632,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/gammix-limited",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "zorgplichtboete",
@@ -1730,7 +1686,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/zorgplichtboete",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "optdeck-service-limited-2",
@@ -1778,7 +1734,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/optdeck-service-limited-2",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "tulipa-ent-limited-0",
@@ -1855,7 +1811,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/rust-clash-entertainment-limited",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "hillside-new-media-malta-plc",
@@ -1909,7 +1865,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/hillside-new-media-malta-plc",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2025-09-16"
   },
   {
@@ -1959,7 +1915,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/betent-b-v-1",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "optdeck-service-limited-1",
@@ -2101,7 +2057,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/goldwin-limited",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "stiefunspeelt",
@@ -2177,7 +2133,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/buurtwachtt",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "turcos",
@@ -2215,7 +2171,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/turcos",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "gamusoft-lp-0",
@@ -2293,7 +2249,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/fbc-b-v-0",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "techno-offshore-limited",
@@ -2518,7 +2474,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/organisator-illegale-bingo",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2025-09-22"
   },
   {
@@ -2797,7 +2753,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/organisator-illegale-poker",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "alimaniere-sociedad-de-responsabilidad",
@@ -2978,7 +2934,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/fbc-b-v",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "vriendenloterij-n-v",
@@ -3024,7 +2980,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/vriendenloterij-n-v",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "fairload-limited",
@@ -3077,7 +3033,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/fairload-limited",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2024-12-24"
   },
   {
@@ -3239,7 +3195,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/bingoal-nederland-b-v-1",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "winbet-n-v",
@@ -3311,7 +3267,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/blockdance-b-v",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "luxurybingods",
@@ -3349,7 +3305,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/luxurybingods",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "holland-casino-n-v-1",
@@ -3449,7 +3405,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/probe-investments-limited",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2025-02-25"
   },
   {
@@ -3496,7 +3452,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/nationale-postcode-loterij-n-v",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "dordtse-queens",
@@ -3548,7 +3504,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/dordtse-queens",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "betent-b-v-0",
@@ -3683,7 +3639,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/schinveld-bv",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2024-04-10"
   },
   {
@@ -3939,7 +3895,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/goldwin-ltd",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "merkur-casino-almere-b-v",
@@ -4011,7 +3967,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/winning-poker-network",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "red-ridge-marketing-0",
@@ -4104,7 +4060,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/videoslots-limited",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "n1-interactive-limited-0",
@@ -4157,7 +4113,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/n1-interactive-limited-0",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2024-08-23"
   },
   {
@@ -4211,7 +4167,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/betpoint-group-limited",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "equinox-dynamic-n-v-domiseda-and-partners-s-r-o",
@@ -4264,7 +4220,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/equinox-dynamic-n-v-domiseda-and-partners-s-r-o",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "bingoal-nederland-b-v-0",
@@ -4317,7 +4273,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/bingoal-nederland-b-v-0",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2024-05-23"
   },
   {
@@ -4428,7 +4384,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/holland-casino-n-v-0",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "toto-online-b-v",
@@ -4746,7 +4702,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/casinoscout-nl",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "slots-dev",
@@ -5033,7 +4989,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/staatsloterij-b-v",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "raging-rhino-n-v",
@@ -5170,7 +5126,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/1x-corp-n-v-exinvest-limited",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "wl-deal",
@@ -5355,7 +5311,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/kelner-automaten-service",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "voormalig-exploitant-dordrecht",
@@ -5487,7 +5443,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/royal-panda-limited",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2021-10-13"
   },
   {
@@ -5853,7 +5809,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/com-coin-operated-machines",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "casumo",
@@ -6276,7 +6232,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/mr-green-limited",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2022-04-19"
   },
   {
@@ -7523,7 +7479,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/total-e-soft-limited-en-xkl-limited",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "belhuis-internetcafe-ephesus",
@@ -7730,7 +7686,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/stichting-sport-twente",
-    "gelezen_op": "2026-12-16"
+    "gelezen_op": "2026-12-23"
   },
   {
     "id": "eetcafe-de-gouw",
@@ -8027,7 +7983,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/7red-com",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2016-04-20"
   },
   {
@@ -8076,7 +8032,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/villa-mountain-view",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2016-06-21"
   },
   {
@@ -8314,7 +8270,7 @@
       }
     ],
     "bron_url": "https://kansspelautoriteit.nl/huizenloterij",
-    "gelezen_op": "2026-12-16",
+    "gelezen_op": "2026-12-23",
     "uitspraak_datum": "2015-02-17"
   },
   {
